@@ -140,15 +140,33 @@ Exception: a feeling that is the message, stated once and plainly, such as congr
 
 Test: nothing in the text is addressed to the writer instead of the reader. Placeholders ("[Name]", "[Company]"), a tool's framing ("Here is a revised version:", "Certainly! Below is"), notes about the model's knowledge, Markdown asterisks in a plain-text message, and a subject line repeated as the body's first line are errors and have no exception, as genuine errors have none under [tests_not_bans.md](../../basics/reference/tests_not_bans.md). The general rule against drafting residue is [claims_and_evidence.md](../../claims/reference/claims_and_evidence.md) § 7.
 
+## Emphasis
+
+### 16. Staged emphasis
+
+Test: a sentence-opening signpost adds a relation the sentence does not already make clear, and a question in running text is one the reader is actually asking at that point. Signpost adverbs ("Notably,", "Crucially,", "Importantly,", "Interestingly,", "Ultimately,") tell the reader how to feel about a sentence before they have read it. A question the text asks and answers at once ("The result? …", "Why does this matter? Because …", "So what changed?") manufactures suspense the content does not have. Both are ways to add emphasis without adding substance, and detectors and expert readers alike count them among machine habits. The repair states the relation itself ("This matters for the rollout because …"), or lets the fact carry its own weight, or cuts the signpost.
+
+Counter-example:
+
+> Notably, the pilot ran without a single outage. The result? Faster orders and happier customers.
+
+Rewrite (sketch):
+
+> The pilot ran without an outage, and orders went through faster.
+
+Exception: a signpost that marks a real contrast or concession the sentence needs ("Unusually for this market, the contract has no lock-in"), a question the reader has just been led to ask in an FAQ or a teaching text, and dialogue.
+
 ## What is not a tell
 
 Some features are widely taken as signs of machine text and are not reliable signs, and a revision that strips them from sound prose makes the text worse. The editors behind Wikipedia's list name several as ineffective indicators, among them correct grammar, a formal or mixed register, a "robotic" tone, and a transition word such as "Additionally" on its own. The em dash is contested. Generated text used it heavily until about 2026, the editors moved it to their historical indicators once newer models were tuned to avoid it, and professional writers use it routinely. A dash fails only where it serves a pattern above, such as the dramatic pivot of entry 5. This module's own prose uses dashes and keeps them.
 
-A single list of three real items, a well-made sentence and a confident claim with its evidence are not tells. The stop rule holds ([claims_and_evidence.md](../../claims/reference/claims_and_evidence.md) § 11). A formulation that is factual, relevant and sayable stands, and a tell test that finds nothing changes nothing.
+A single list of three real items, a well-made sentence and a confident claim with its evidence are not tells. Neither are the devices of skilled prose when they do their work: deliberate repetition, a parallel that carries a real comparison, anaphora in a speech or a poem. Formal English shaped by another language or by a Commonwealth schooling is not a tell either. Automated detectors misread exactly these features ([why_machine_text_fails.md](why_machine_text_fails.md) §5), and writers who strip them, or who add typos and drop commas to look human, damage their text without reliably changing a score. A revision under this catalogue never removes a device that passes its test and never introduces an error. The stop rule holds ([claims_and_evidence.md](../../claims/reference/claims_and_evidence.md) § 11). A formulation that is factual, relevant and sayable stands, and a tell test that finds nothing changes nothing.
 
 ## How to apply
 
 Run the catalogue on a finished draft, after the reader and integrity checks, as part of [read_for_tells.md](../rules/read_for_tells.md). Read once straight through for entries 11–13, which show only at the level of the whole text, then sentence by sentence for the rest. For each hit, find what the sentence was meant to say. Write that specific thing, or cut the sentence.
+
+No AI detector is part of this gate. A detector's score neither clears a draft nor condemns it, and a draft is never revised to move one. The catalogue asks what each sentence does for its reader, which a detector cannot judge.
 
 ## Sources
 
@@ -157,3 +175,6 @@ Run the catalogue on a finished draft, after the reader and integrity checks, as
 - https://aclanthology.org/2025.coling-main.426 — Juzek and Ward, COLING 2025: 21 focal words overrepresented in LLM-generated abstracts; accessed 2026-11-23.
 - https://aclanthology.org/2025.acl-long.267 — Russell, Karpinska and Iyyer, ACL 2025: expert detectors' cues (vocabulary, formulaic structure, originality, clarity); accessed 2026-11-23.
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC10089155 — Jakesch, Hancock and Naaman, *PNAS* 2023: the flawed human cues (pronouns, contractions, family topics) that camouflage would exploit; accessed 2026-11-23.
+- https://www.npr.org/2026/10/31/nx-s1-5963520/ai-writing-detectors-pangram — Johnston, NPR, 31 October 2026: detector triggers named by Chris Callison-Burch, among them sentence-opening adverbs ("notably", "crucially") and a question followed at once by its answer; accessed 2026-12-06.
+- https://aiweekly.co/alerts/pangrams-ai-detector-is-reshaping-what-human-prose-looks-like — AI Weekly on the Bloomberg feature of 30 October 2026: the devices writers now strip and the one-character verdict flip; accessed 2026-12-06.
+- https://authorsguild.org/news/can-ai-detectors-be-trusted/ — Authors Guild, 26 May 2026: why refined, controlled human prose resembles what detectors flag; accessed 2026-12-06.

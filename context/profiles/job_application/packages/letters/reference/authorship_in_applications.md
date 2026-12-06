@@ -23,6 +23,10 @@ The forms below are the machine tells of [tell_catalogue.md](../../../../core/pa
 - "I would welcome the opportunity to discuss how I can contribute to your continued success" is a service closer with an inflated-significance tail. The close in [cover_letter.md](cover_letter.md) states interest and mutuality in one plain sentence.
 - Three adjectives for the applicant ("motivated, adaptable and detail-oriented") are a habitual triad of self-labels (anti-pattern catalogue entry 12).
 
+## Detector screening
+
+Some recruiters and clients run applications and writing samples through an AI detector. A ghostwriter lost a paid commission in 2026 after a client's detectors flagged a sample she had written herself. The defence is the one in [author_integrity.md](../../../../core/packages/integrity/reference/author_integrity.md) § 6: an application written from the applicant's own facts and reasons, with its drafts kept. The prose is never roughened, seeded with errors or stripped of sound devices to get past a detector, because the human reader who decides still reads it, and detector verdicts flip on a single character ([why_machine_text_fails.md](../../../../core/packages/machine_tells/reference/why_machine_text_fails.md) § 5). If an employer raises a detector result, the applicant answers factually about how they wrote the text, and the drafts are the evidence.
+
 ## Policies on assisted applications
 
 Some employers, schools and programmes state whether applicants may use AI tools for application material, or ask them to declare it. Such a statement is binding policy and is followed, per [disclosing_assistance.md](../../../../core/packages/integrity/reference/disclosing_assistance.md) § 1. Where nothing is stated, silence is allowed and a false statement is not (§ 3 there).
@@ -31,3 +35,4 @@ Some employers, schools and programmes state whether applicants may use AI tools
 
 - https://arxiv.org/abs/2511.08785 — Galdin and Silbert, "Making Talk Cheap: Generative AI and Labor Market Signaling", working paper, 11 November 2025 (employers' willingness to pay for customized applications before and after LLMs); accessed 2026-11-23.
 - https://www.nber.org/papers/w30886 — Wiles, Munyikwa and Horton, "Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires", *Management Science* 71(12), 2025, doi:10.1287/mnsc.2024.04528; accessed 2026-11-23.
+- https://www.npr.org/2026/10/31/nx-s1-5963520/ai-writing-detectors-pangram — Johnston, "Your writing was flagged as AI. What does that actually mean?", NPR, 31 October 2026 (a ghostwriter's writing sample flagged by a client's detectors); accessed 2026-12-06.
